@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chawanwit Akarajirathanachot</title>
+  <link rel="shortcut icon" href="./assets/images/NHK-black.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- ─── SIDEBAR ─── -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-top">
+          <div class="avatar-wrap">
+            <img src="./assets/images/me.png" alt="Chawanwit Akarajirathanachot">
+          </div>
+          <div class="sidebar-name">Chawanwit Akarajirathanachot</div>
+          <span class="sidebar-role">Trainer &amp; Developer</span>
+        </div>
+
+        <div class="contacts-section">
+          <div class="contact-item">
+            <div class="contact-icon"><ion-icon name="mail-outline"></ion-icon></div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value"><a href="mailto:chawanwit.akarajirathanachot@gmail.com">chawanwit.aka…@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-value"><a href="tel:+66829522797">+66 82-952-2797</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><ion-icon name="calendar-outline"></ion-icon></div>
+            <div>
+              <div class="contact-label">Birthday</div>
+              <div class="contact-value"><time datetime="2005-09-14">September 14, 2005</time></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><ion-icon name="location-outline"></ion-icon></div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Si Racha, Chonburi, Thailand</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-section">
+          <a href="https://facebook.com/Meck.robot" class="social-link" target="_blank">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+          <a href="https://github.com/Karibura-Cyber/" class="social-link" target="_blank">
+            <ion-icon name="logo-github"></ion-icon>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ─── NAVBAR ─── -->
+    <nav class="navbar" style="grid-column:2;">
+      <button class="navbar-btn active" data-target="about">About</button>
+      <button class="navbar-btn" data-target="resume">Resume</button>
+      <button class="navbar-btn" data-target="portfolio">Portfolio</button>
+    </nav>
+
+    <!-- ─── CONTENT ─── -->
+    <div class="content-area">
+
+      <!-- ABOUT -->
+      <article class="article active" id="about">
+        <div class="section-label" style="margin-bottom:24px">
+          <h2>About me</h2>
+          <div class="label-line"></div>
+        </div>
+
+        <div class="about-text">
+          <p>Hello, my name is <b>Chawanwit Akarajirathanachot</b>, or you can call me <u>Meck</u>. I'm <span id="age">0</span> years old and deeply passionate about programming, especially robotics, because it allows for hands-on learning and real-world applications. My passion lies in making robotics technology more accessible to children and the general public, whether by reducing costs, providing necessary tools, or overcoming other barriers.</p>
+          <p>I founded a team called <b>NightHawk Robotics</b>, which focuses on designing and producing educational robots. Our goal is to enable students and anyone interested to explore, practice, and develop their skills in robotics.</p>
+        </div>
+
+        <div style="margin-bottom:16px;">
+          <div style="font-family:var(--font-display);font-size:15px;font-weight:700;color:var(--text-primary);margin-bottom:16px;letter-spacing:0.02em;">What I'm doing</div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <ion-icon name="code-slash-outline" class="service-icon"></ion-icon>
+            <h4>Web Design</h4>
+            <p>The most modern and high-quality design made at a professional level.</p>
+          </div>
+          <div class="service-card">
+            <ion-icon name="code-working-outline" class="service-icon"></ion-icon>
+            <h4>Web Development</h4>
+            <p>High-quality development of sites built on NodeJS with modern stacks.</p>
+          </div>
+          <div class="service-card">
+            <ion-icon name="construct-outline" class="service-icon"></ion-icon>
+            <h4>Robotic Design</h4>
+            <p>Designing and developing educational robots based on Arduino and ROS, including bomb-defuse robots and CubeSats.</p>
+          </div>
+          <div class="service-card">
+            <ion-icon name="settings-outline" class="service-icon"></ion-icon>
+            <h4>Robotic Programming</h4>
+            <p>Programming and debugging of robotic systems using Python and C++.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- RESUME -->
+      <article class="article" id="resume">
+        <div class="section-label" style="margin-bottom:28px">
+          <h2>Resume</h2>
+          <div class="label-line"></div>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-block">
+          <div class="timeline-header">
+            <div class="timeline-icon"><ion-icon name="book-outline"></ion-icon></div>
+            <div class="timeline-title">Education</div>
+          </div>
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <h4>42Bangkok, KMITL</h4>
+              <span class="date">2024 — 2025</span>
+              <p>Studying software development at 42Bangkok, KMITL — a peer-to-peer learning institution focused on problem-solving and programming skills.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>Aerospace Engineering, KMUTNB</h4>
+              <span class="date">2024 — 2025</span>
+              <p>Pursuing a Bachelor of Engineering in Aerospace Engineering at King Mongkut's University of Technology North Bangkok.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>Surasak Wittayakom School</h4>
+              <span class="date">2018 — 2024</span>
+              <p>Completed secondary education and began learning robotics technology and programming using C and C++.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>Watnaphrao School</h4>
+              <span class="date">2012 — 2018</span>
+              <p>Primary school education.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="resume-block">
+          <div class="timeline-header">
+            <div class="timeline-icon"><ion-icon name="briefcase-outline"></ion-icon></div>
+            <div class="timeline-title">Experience</div>
+          </div>
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <h4>CEO of NightHawk Robotics</h4>
+              <span class="date">2023 — Present</span>
+              <p>Established NightHawk Robotics, focusing on robotics education and knowledge sharing. Designing and developing robots for educational purposes and competitions.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>Web Master of IVAO Thailand</h4>
+              <span class="date">2024 — Present</span>
+              <p>Serving as Web Master for the International Virtual Aviation Organization Thailand Division (IVAOTH).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div style="margin-bottom:16px;">
+          <div class="timeline-header">
+            <div class="timeline-icon"><ion-icon name="flash-outline"></ion-icon></div>
+            <div class="timeline-title">Skills</div>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h4>Web Stack</h4>
+            <div class="skill-tag-list">
+              <span class="skill-tag">NodeJS</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag expert">ExpressJS</span>
+              <span class="skill-tag">NextJS</span>
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag expert">Bootstrap</span>
+              <span class="skill-tag expert">EJS</span>
+              <span class="skill-tag expert">Flask</span>
+              <span class="skill-tag expert">MongoDB</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h4>Programming</h4>
+            <div class="skill-tag-list">
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag expert">Python</span>
+              <span class="skill-tag expert">C</span>
+              <span class="skill-tag">C++</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h4>Engineering</h4>
+            <div class="skill-tag-list">
+              <span class="skill-tag expert">CAD / CAM</span>
+              <span class="skill-tag expert">Technical Drawing</span>
+              <span class="skill-tag expert">Robotic Design</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h4>Soft Skills</h4>
+            <div class="skill-tag-list">
+              <span class="skill-tag">Quick Learner</span>
+              <span class="skill-tag">Perseverance</span>
+              <span class="skill-tag">Communication</span>
+              <span class="skill-tag">Teaching &amp; Mentoring</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PORTFOLIO -->
+      <article class="article" id="portfolio">
+        <div class="section-label" style="margin-bottom:24px">
+          <h2>Portfolio</h2>
+          <div class="label-line"></div>
+        </div>
+
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web development">Web Development</button>
+          <button class="filter-btn" data-filter="training">Training</button>
+          <button class="filter-btn" data-filter="toys">Toys</button>
+        </div>
+
+        <div class="projects-grid">
+          <a class="project-card" href="https://dropctf.live/" target="_blank" data-category="web development">
+            <div class="project-thumb">
+              <img src="./assets/images/dropctf.png" alt="DropCTF" loading="lazy">
+              <div class="project-overlay"><ion-icon name="eye-outline"></ion-icon></div>
+            </div>
+            <div class="project-info">
+              <h3>DropCTF</h3>
+              <div class="project-cat-badge">Web Development</div>
+            </div>
+          </a>
+
+          <a class="project-card" href="#" data-category="web development">
+            <div class="project-thumb">
+              <img src="./assets/images/nhkpcb.png" alt="NHK PCB" loading="lazy">
+              <div class="project-overlay"><ion-icon name="eye-outline"></ion-icon></div>
+            </div>
+            <div class="project-info">
+              <h3>NHK PCB <span style="color:#e55;font-size:11px;font-family:var(--font-body);font-weight:400;">Inactive</span></h3>
+              <div class="project-cat-badge">Web Development</div>
+            </div>
+          </a>
+
+          <a class="project-card" href="#" data-category="web development">
+            <div class="project-thumb">
+              <img src="./assets/images/ivaowebsite.png" alt="IVAO Thailand" loading="lazy">
+              <div class="project-overlay"><ion-icon name="eye-outline"></ion-icon></div>
+            </div>
+            <div class="project-info">
+              <h3>IVAO Thailand Website</h3>
+              <div class="project-cat-badge">Web Development</div>
+            </div>
+          </a>
+
+          <a class="project-card" href="#" data-category="training">
+            <div class="project-thumb">
+              <img src="./assets/images/robot-training1.png" alt="Robot Training" loading="lazy">
+              <div class="project-overlay"><ion-icon name="eye-outline"></ion-icon></div>
+            </div>
+            <div class="project-info">
+              <h3>Robot Training — Surasak Wittayakom</h3>
+              <div class="project-cat-badge">Training</div>
+            </div>
+          </a>
+
+          <a class="project-card" href="#" data-category="training">
+            <div class="project-thumb">
+              <img src="./assets/images/robot-training2.png" alt="Robot Training PTSP" loading="lazy">
+              <div class="project-overlay"><ion-icon name="eye-outline"></ion-icon></div>
+            </div>
+            <div class="project-info">
+              <h3>Robot Training — PTSP</h3>
+              <div class="project-cat-badge">Training</div>
+            </div>
+          </a>
+
+          <a class="project-card" href="#" data-category="toys">
+            <div class="project-thumb">
+              <img src="./assets/images/blackcat.png" alt="BlackCat Robot" loading="lazy">
+              <div class="project-overlay"><ion-icon name="eye-outline"></ion-icon></div>
+            </div>
+            <div class="project-info">
+              <h3>BlackCat Robot Education Kits</h3>
+              <div class="project-cat-badge">Training / Toys</div>
+            </div>
+          </a>
+        </div>
+      </article>
+
+    </div><!-- /content-area -->
+  </div><!-- /layout -->
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <script>
+    // Age
+    const birthDate = new Date('2005-09-14');
+    const now = new Date();
+    let age = now.getFullYear() - birthDate.getFullYear();
+    if (now < new Date(now.getFullYear(), birthDate.getMonth(), birthDate.getDate())) age--;
+    document.getElementById('age').textContent = age;
+
+    // Tab navigation
+    const navBtns = document.querySelectorAll('.navbar-btn');
+    const articles = document.querySelectorAll('.article');
+
+    navBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        navBtns.forEach(b => b.classList.remove('active'));
+        articles.forEach(a => a.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.target).classList.add('active');
+      });
+    });
+
+    // Portfolio filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.filter;
+        projectCards.forEach(card => {
+          const cardCat = card.dataset.category;
+          card.dataset.hidden = (cat !== 'all' && cardCat !== cat) ? 'true' : 'false';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
